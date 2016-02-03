@@ -3,6 +3,8 @@
 
 ### Some useful references in the web about Rmarkdown:
 
+*Pandoc*
+- https://github.com/jgm/pandoc/issues/813
 
 ### Some pages to check out:
 *Style*
