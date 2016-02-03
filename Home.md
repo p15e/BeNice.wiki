@@ -17,3 +17,7 @@
  - http://galahad.well.ox.ac.uk/repro/
  - https://gist.github.com/benmarwick/f3e0cafe668f3d6ff6e5
  - http://www.ssc.wisc.edu/sscc/pubs/RFR/RFR_DataPres.html
+
+
+On printing data frames out as markdown tables
+ - using pander (from  http://stackoverflow.com/questions/28166168/how-to-bold-a-cell-in-a-table-kable-in-rmarkdown )
