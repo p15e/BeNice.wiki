@@ -16,3 +16,4 @@
  - https://github.com/adletaw/captioner
  - http://galahad.well.ox.ac.uk/repro/
  - https://gist.github.com/benmarwick/f3e0cafe668f3d6ff6e5
+ - http://www.ssc.wisc.edu/sscc/pubs/RFR/RFR_DataPres.html
